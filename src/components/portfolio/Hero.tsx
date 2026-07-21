@@ -72,7 +72,7 @@ export function Hero() {
           <div className="mt-10 flex flex-wrap gap-4">
             <a
               href="#biomedical"
-              className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-primary to-primary-glow px-6 py-3 text-sm font-medium text-primary-foreground shadow-[var(--shadow-glow)] hover:scale-[1.02] transition-transform"
+              className="inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-medium text-primary-foreground hover:bg-primary/90 transition"
             >
               Explore my work
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
@@ -94,7 +94,7 @@ export function Hero() {
               { n: "20+", l: "Talks & papers" },
             ].map((s) => (
               <div key={s.l}>
-                <div className="text-3xl font-display font-bold text-gradient">{s.n}</div>
+                <div className="text-3xl font-display font-bold text-foreground">{s.n}</div>
                 <div className="text-xs uppercase tracking-wider text-muted-foreground mt-1">
                   {s.l}
                 </div>
@@ -105,11 +105,11 @@ export function Hero() {
 
         {/* Right visual */}
         <div className="relative hidden lg:block">
-          <div className="relative aspect-square rounded-3xl overflow-hidden glow-border animate-float">
-            <div className="absolute inset-0 bg-gradient-to-br from-primary/15 via-transparent to-primary-glow/10" />
+          <div className="relative aspect-square rounded-3xl overflow-hidden border border-border animate-float">
+            <div className="absolute inset-0 bg-gradient-to-br from-muted/30 via-transparent to-primary/[0.06]" />
             <div className="absolute inset-0 grid place-items-center">
               <div className="text-center">
-                <div className="font-display text-8xl font-bold text-gradient">NM</div>
+                <div className="font-display text-8xl font-bold text-foreground">NM</div>
                 <div className="mt-4 text-sm uppercase tracking-[0.4em] text-muted-foreground">
                   Code · Care · Curiosity
                 </div>
@@ -126,3 +126,4 @@ export function Hero() {
     </section>
   );
 }
+
