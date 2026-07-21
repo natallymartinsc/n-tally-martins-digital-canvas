@@ -106,7 +106,7 @@ export function Hero() {
         {/* Right visual */}
         <div className="relative hidden lg:block">
           <div className="relative aspect-square rounded-3xl overflow-hidden glow-border animate-float">
-            <div className="absolute inset-0 bg-gradient-to-br from-primary/40 via-transparent to-primary-glow/30" />
+            <div className="absolute inset-0 bg-gradient-to-br from-primary/15 via-transparent to-primary-glow/10" />
             <div className="absolute inset-0 grid place-items-center">
               <div className="text-center">
                 <div className="font-display text-8xl font-bold text-gradient">NM</div>
