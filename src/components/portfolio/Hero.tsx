@@ -56,10 +56,11 @@ export function Hero() {
           <h1 className="mt-6 text-5xl sm:text-6xl lg:text-7xl font-bold leading-[1.05] text-foreground">
             Hello, I'm
             <br />
-            <span className="inline-block min-h-[1.2em] text-foreground">
+            <span className="text-gradient inline-block min-h-[1.2em]">
               {typed}
               <span className="animate-blink text-primary-glow">|</span>
             </span>
+
           </h1>
 
 
