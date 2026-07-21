@@ -44,8 +44,8 @@ export function Hero() {
   return (
     <section id="top" className="relative min-h-screen flex items-center pt-24 pb-16 overflow-hidden">
       {/* Decorative gradient blob */}
-      <div className="absolute -top-24 -right-24 h-[500px] w-[500px] rounded-full bg-primary/30 blur-[120px] animate-float pointer-events-none" />
-      <div className="absolute bottom-0 -left-24 h-[400px] w-[400px] rounded-full bg-primary-glow/20 blur-[120px] pointer-events-none" />
+      <div className="absolute -top-32 -right-32 h-[380px] w-[380px] rounded-full bg-primary/10 blur-[140px] animate-float pointer-events-none" />
+      <div className="absolute bottom-0 -left-32 h-[300px] w-[300px] rounded-full bg-primary-glow/5 blur-[140px] pointer-events-none" />
 
       <div className="relative mx-auto max-w-7xl px-6 grid lg:grid-cols-[1.4fr_1fr] gap-12 items-center w-full">
         <div>
