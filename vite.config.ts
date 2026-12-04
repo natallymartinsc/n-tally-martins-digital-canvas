@@ -6,10 +6,22 @@
 // You can pass additional config via defineConfig({ vite: { ... }, etc... }) if needed.
 import { defineConfig } from "@lovable.dev/vite-tanstack-config";
 
+// GitHub Pages build (set by .github/workflows/deploy.yml): static prerender served
+// from https://<user>.github.io/<repo>/. Lovable builds are unaffected.
+const pagesBase = process.env.GITHUB_PAGES_BASE;
+
 export default defineConfig({
   tanstackStart: {
     // Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).
     // nitro/vite builds from this
     server: { entry: "server" },
+    ...(pagesBase
+      ? {
+          router: { basepath: pagesBase },
+          prerender: { enabled: true, crawlLinks: true },
+          pages: [{ path: "/" }],
+        }
+      : {}),
   },
+  ...(pagesBase ? { vite: { base: pagesBase } } : {}),
 });
