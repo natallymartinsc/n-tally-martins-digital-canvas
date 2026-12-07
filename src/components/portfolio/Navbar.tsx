@@ -1,13 +1,10 @@
 import { useEffect, useState } from "react";
 
 const links = [
-  { href: "#about", label: "About" },
+  { href: "#resume", label: "About" },
+  { href: "#biomedical", label: "Focus Area" },
   { href: "#academic", label: "Academic" },
-  { href: "#awards", label: "Awards" },
-  { href: "#biomedical", label: "Biomedical" },
-  { href: "#talks", label: "Talks" },
-  { href: "#resume", label: "Resume" },
-  { href: "#contact", label: "Contact" },
+  { href: "#awards", label: "Hackathon Prizes" },
 ];
 
 export function Navbar() {
@@ -49,10 +46,12 @@ export function Navbar() {
         </nav>
 
         <a
-          href="#contact"
+          href="https://www.linkedin.com/in/natallymartins/"
+          target="_blank"
+          rel="noreferrer"
           className="hidden md:inline-flex items-center rounded-full border border-primary-glow/40 px-4 py-2 text-sm text-foreground hover:bg-primary/20 transition"
         >
-          Let's talk
+          LinkedIn
         </a>
 
         <button

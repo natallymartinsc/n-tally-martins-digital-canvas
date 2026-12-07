@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f472b6"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+  </defs>
+  <!-- DNA double helix -->
+  <path d="M20 6 C20 6, 44 18, 44 22 C44 26, 20 38, 20 42 C20 46, 44 54, 44 58" stroke="url(#g)" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <path d="M44 6 C44 6, 20 18, 20 22 C20 26, 44 38, 44 42 C44 46, 20 54, 20 58" stroke="url(#g)" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <!-- Base pairs -->
+  <line x1="24" y1="14" x2="40" y2="14" stroke="#f9a8d4" stroke-width="2" stroke-linecap="round"/>
+  <line x1="22" y1="22" x2="42" y2="22" stroke="#f9a8d4" stroke-width="2" stroke-linecap="round"/>
+  <line x1="24" y1="30" x2="40" y2="30" stroke="#f9a8d4" stroke-width="2" stroke-linecap="round"/>
+  <line x1="22" y1="42" x2="42" y2="42" stroke="#f9a8d4" stroke-width="2" stroke-linecap="round"/>
+  <line x1="24" y1="50" x2="40" y2="50" stroke="#f9a8d4" stroke-width="2" stroke-linecap="round"/>
+</svg>

@@ -1,9 +1,10 @@
 import { useEffect, useState } from "react";
+import portrait from "@/assets/portrait.jpg";
 
 const PHRASES = [
   "Nátally Martins",
   "a Full Stack Software Engineer",
-  "a Biomedical Informatics researcher",
+  "building at Dell Technologies",
 ];
 
 function useTyping(words: string[], typeSpeed = 90, deleteSpeed = 45, pause = 1600) {
@@ -60,15 +61,12 @@ export function Hero() {
               {typed}
               <span className="animate-blink text-primary">|</span>
             </span>
-
-
           </h1>
 
-
           <p className="mt-8 max-w-xl text-lg text-muted-foreground leading-relaxed">
-            Bridging software engineering and healthcare through code. I build systems
-            that turn complex biomedical data into human-centered decisions — one
-            elegant line at a time.
+            Full-Stack Software Engineer focused on backend development, system
+            integrations and scalable enterprise applications. Powered by curiosity,
+            deadlines and a mass amount of coffee.
           </p>
 
           <div className="mt-10 flex flex-wrap gap-4">
@@ -82,46 +80,30 @@ export function Hero() {
               </svg>
             </a>
             <a
-              href="#contact"
-              className="inline-flex items-center rounded-full border border-border px-6 py-3 text-sm font-medium hover:border-primary-glow hover:text-primary-glow transition"
+              href="https://www.linkedin.com/in/natallymartins/"
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-2 rounded-full border border-border px-6 py-3 text-sm font-medium hover:border-primary-glow hover:text-primary-glow transition"
             >
-              Get in touch
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.86-3.04-1.86 0-2.14 1.45-2.14 2.95v5.66H9.36V9h3.4v1.56h.05c.47-.89 1.63-1.83 3.36-1.83 3.6 0 4.27 2.37 4.27 5.45v6.27zM5.34 7.43a2.06 2.06 0 110-4.12 2.06 2.06 0 010 4.12zM7.12 20.45H3.56V9h3.56v11.45z" />
+              </svg>
+              LinkedIn
             </a>
           </div>
 
-          <div className="mt-14 grid grid-cols-3 gap-6 max-w-md">
-            {[
-              { n: "5+", l: "Years coding" },
-              { n: "10+", l: "Awards & prizes" },
-              { n: "20+", l: "Talks & papers" },
-            ].map((s) => (
-              <div key={s.l}>
-                <div className="text-3xl font-display font-bold text-foreground">{s.n}</div>
-                <div className="text-xs uppercase tracking-wider text-muted-foreground mt-1">
-                  {s.l}
-                </div>
-              </div>
-            ))}
-          </div>
         </div>
-
-        {/* Right visual */}
         <div className="relative hidden lg:block">
-          <div className="relative aspect-square rounded-3xl overflow-hidden border border-border animate-float">
-            <div className="absolute inset-0 bg-gradient-to-br from-muted/30 via-transparent to-primary/[0.06]" />
-            <div className="absolute inset-0 grid place-items-center">
-              <div className="text-center">
-                <div className="font-display text-8xl font-bold text-foreground">NM</div>
-                <div className="mt-4 text-sm uppercase tracking-[0.4em] text-muted-foreground">
-                  Code · Care · Curiosity
-                </div>
-              </div>
-            </div>
-            <div className="absolute top-6 left-6 h-2 w-2 rounded-full bg-primary-glow" />
-            <div className="absolute bottom-6 right-6 h-2 w-2 rounded-full bg-primary-glow" />
-          </div>
-          <div className="absolute -bottom-6 -left-6 glass-card rounded-2xl px-5 py-3 text-xs uppercase tracking-wider">
-            <span className="text-primary-glow">●</span> Available for collaboration
+          <div className="absolute -inset-4 bg-gradient-to-br from-primary/30 to-primary-glow/20 blur-3xl rounded-full pointer-events-none" />
+          <div className="relative aspect-[4/5] overflow-hidden rounded-3xl border border-border">
+            <img
+              src={portrait}
+              alt="Nátally Martins"
+              width={1024}
+              height={1024}
+              className="h-full w-full object-cover"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-background/60 via-transparent to-transparent" />
           </div>
         </div>
       </div>

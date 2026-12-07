@@ -25,7 +25,7 @@ const talks = [
     caption: "Women in Tech Panel · Global Summit",
     date: "June 2024",
     description:
-      "Joined an international panel of founders and engineers discussing representation, mentorship and building healthtech that includes everyone. My focus: how diverse teams design better clinical products, and what allyship looks like beyond the hiring pipeline.",
+      "Joined an international panel of founders and engineers discussing representation, mentorship and building healthtech that includes everyone. My focus: how diverse teams design better clinical products and what allyship looks like beyond the hiring pipeline.",
   },
 ];
 

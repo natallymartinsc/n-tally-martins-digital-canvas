@@ -6,7 +6,7 @@ export function Footer() {
           © {new Date().getFullYear()} Nátally Martins. Crafted with care and{" "}
           <span className="text-primary-glow">♡</span>.
         </div>
-        <div className="text-xs uppercase tracking-[0.3em]">Women in tech · always</div>
+        <div className="text-xs uppercase tracking-[0.3em]">Built with React + TypeScript</div>
       </div>
     </footer>
   );

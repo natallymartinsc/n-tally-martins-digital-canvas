@@ -78,24 +78,24 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Nátally Martins — Full Stack Engineer & Biomedical Informatics" },
+      { title: "Nátally Martins — Full Stack Software Engineer" },
       {
         name: "description",
         content:
-          "Portfolio of Nátally Martins — Full Stack Software Engineer and Biomedical Informatics researcher. Academic work, awards, talks and projects.",
+          "Portfolio of Nátally Martins — Full Stack Software Engineer at Dell Technologies. Projects, hackathons, research and more.",
       },
       { name: "author", content: "Nátally Martins" },
       { property: "og:title", content: "Nátally Martins — Portfolio" },
       {
         property: "og:description",
-        content: "Full Stack Software Engineer & Biomedical Informatics researcher.",
+        content: "Full Stack Software Engineer at Dell Technologies.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [
       { rel: "stylesheet", href: appCss },
-      { rel: "icon", href: `${import.meta.env.BASE_URL}favicon.ico`, type: "image/x-icon" },
+      { rel: "icon", href: `${import.meta.env.BASE_URL}favicon.svg`, type: "image/svg+xml" },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       {
