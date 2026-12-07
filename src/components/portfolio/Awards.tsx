@@ -1,3 +1,4 @@
+import { useRef } from "react";
 import Autoplay from "embla-carousel-autoplay";
 import { SectionHeading } from "./SectionHeading";
 import {
@@ -71,6 +72,10 @@ const awards: Award[] = [
 ];
 
 export function Awards() {
+  const autoplay = useRef(
+    Autoplay({ delay: 4000, stopOnInteraction: false, stopOnMouseEnter: true }),
+  );
+
   return (
     <section id="awards" className="py-28 relative">
       <div className="mx-auto max-w-7xl px-6">
@@ -82,7 +87,7 @@ export function Awards() {
         <div className="mt-16">
           <Carousel
             opts={{ align: "start", loop: true }}
-            plugins={[Autoplay({ delay: 4000, stopOnInteraction: false, stopOnMouseEnter: true })]}
+            plugins={[autoplay.current]}
             className="w-full"
           >
             <CarouselContent className="-ml-6">
