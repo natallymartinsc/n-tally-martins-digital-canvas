@@ -29,7 +29,7 @@ export function Navbar() {
             N
           </span>
           <span className="font-display text-lg tracking-wide">
-            Nátally<span className="text-primary-glow">.</span>
+            Nátally Martins
           </span>
         </a>
 
